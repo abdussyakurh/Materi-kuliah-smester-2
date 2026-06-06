@@ -1,4 +1,4 @@
-
+ 
 #fungsi input
 print("Tell me anything...")
 anything = input()
@@ -11,7 +11,7 @@ print("Hmm...", anything, "...really?")
 #input dengan tipe data string
 anything = input("Enter a number: ")
 something = anything ** 2.0
-print(anything3, "to the power of 2 is",something)
+print(anything, "to the power of 2 is",something)
 
 #conversion 1
 anything = float(input("Enter a number: "))

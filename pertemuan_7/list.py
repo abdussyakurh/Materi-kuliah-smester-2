@@ -1,4 +1,3 @@
-'''
 #index list
 angka = [10, 2, 3, 68, 90] #membuat list
 print("Isi list dari awal :", angka) #print list di awal
@@ -110,7 +109,7 @@ for i in range(length // 2):
     my_list[i], my_list[length - i - 1] = my_list[length - i - 1], my_list[i]
 
 print(my_list)
-'''
+
 #kuis 20
 #langkah 1
 exo = [] #membuat list kosong

@@ -1,4 +1,3 @@
-'''
 #contoh 1
 while True:
     print("nyangkut di perulangan tak hingga")
@@ -202,7 +201,7 @@ var = 17
 var_right = var >> 1
 var_left = var << 2
 print(var_left, var_right)
-'''
+
 #kuis 18
 x = 4
 y = 1
